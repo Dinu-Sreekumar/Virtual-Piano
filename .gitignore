@@ -1,0 +1,33 @@
+# Virtual Environment
+# Ignores the virtual environment folder, regardless of its name.
+venv/
+env/
+.venv/
+.env/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build artifacts and distribution folders
+build/
+dist/
+*.egg-info/
+*.egg
+
+# IDE and editor directories
+# Add your specific IDE's folder if it's not listed.
+.vscode/
+.idea/
+
+# Environment variables
+# This file often contains sensitive keys and should never be committed.
+.env
+
+# Operating System generated files
+# macOS
+.DS_Store
+# Windows
+Thumbs.db
