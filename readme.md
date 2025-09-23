@@ -15,6 +15,13 @@ Before we get started, let's make sure you have everything you need:
 * A folder named **`sounds`** in the same directory as the project. Make sure it's filled with the note audio files (C.wav, D.wav, etc.).
 
 ---
+## Screenshots
+
+# Screenshot of the code
+
+![Project Screenshot 1](./Screenshot/piano_code1.png)
+![Project Screenshot 1](./Screenshot/piano_code2.png)
+![Project Screenshot 1](./Screenshot/piano_code3.png)
 
 ## Let's Get It Running
 
